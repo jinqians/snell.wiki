@@ -1,4 +1,4 @@
-> 本页从 [README](https://github.com/jinqians/snell.sh#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
+> 本页从 [README](https://github.com/jinqians/snell#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
 
 镜像地址：[`jinqians/snell-server`](https://hub.docker.com/r/jinqians/snell-server)
 

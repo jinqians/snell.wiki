@@ -1,7 +1,7 @@
 # snell.sh Wiki
 
-[README](https://github.com/jinqians/snell.sh#readme) 只讲部署；功能、用法和原理都在这里。
-The [README](https://github.com/jinqians/snell.sh/blob/main/README.en.md) covers deployment only; everything else is here.
+[README](https://github.com/jinqians/snell#readme) 只讲部署；功能、用法和原理都在这里。
+The [README](https://github.com/jinqians/snell/blob/main/README.en.md) covers deployment only; everything else is here.
 
 ## 中文
 

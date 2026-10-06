@@ -1,4 +1,4 @@
-> Moved here from the [README](https://github.com/jinqians/snell.sh#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
+> Moved here from the [README](https://github.com/jinqians/snell#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
 
 The scripts in this repository **no longer bundle traffic management** (the old
 implementation was retired as incomplete). Quotas are handled by

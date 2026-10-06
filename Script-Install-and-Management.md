@@ -1,4 +1,4 @@
-> Moved here from the [README](https://github.com/jinqians/snell.sh#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
+> Moved here from the [README](https://github.com/jinqians/snell#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
 
 ## a. Auto-detect the system (easiest)
 
@@ -80,24 +80,38 @@ The `snell-docker.jinqians.com` script (v1.4+) applies this fix automatically.
 After installing, `snell` opens it:
 
 ```
-  Snell 管理脚本 v6.2                           jinqians.com
-  ──────────────────────────────────────────────────────────
-  Snell      ● 运行中 1/1   v5×1   内存 9.0 MB
-  ShadowTLS  ○ 未安装    BBR ○ 未启用    分流 ○ 未启用
-  ──────────────────────────────────────────────────────────
-  Install   1  Install Snell           2  Uninstall Snell
-  Config    3  Show config             4  Change port / PSK / DNS
-            5  Multi-user              6  Version management (v4 / v5 / v6)
-  Service   7  Restart service         8  Service status
-  Extras    9  ShadowTLS              10  BBR
-           11  Rule-based routing     12  Egress control (v5 / v6)
-  Script   13  Update script           0  Exit
-  ──────────────────────────────────────────────────────────
+   ____     _   _    _____    _        _
+  / ___|   | \ | |  | ____|  | |      | |
+  \___ \   |  \| |  |  _|    | |      | |
+   ___) |  | |\  |  | |___   | |___   | |___
+  |____/   |_| \_|  |_____|  |_____|  |_____|
+
+  Snell Manager v6.2  ·····  ◆ https://jinqians.com
+  ──────────────────────────────────────────────
+  IP        ▶  203.0.113.10     Snell     ▶  running 1/1
+  Version   ▶  v5×1             Memory    ▶  6.8 MB
+  ShadowTLS ▶  not installed    BBR       ▶  off
+  Routing   ▶  off
+  ──────────────────────────────────────────────
+
+══════════════════════════════════════════════════════════════
+                      JQ's Snell Manager
+══════════════════════════════════════════════════════════════
+   1. Install Snell                   8. Service status
+   2. Uninstall Snell                 9. ShadowTLS
+   3. Show config                    10. BBR
+   4. Change port / PSK / DNS        11. Rule-based routing (sing-box)
+   5. Multi-user                     12. Egress control (v5/v6)
+   6. Version management (v4/v5/v6)  13. Update script
+   7. Restart service
+──────────────────────────────────────────────────────────────
+   0. Exit
+══════════════════════════════════════════════════════════════
 ```
 
-(The menu itself is in Chinese; the entries are translated here. The two lines on top are the
-status: how many Snell services run, on which versions, their memory; whether ShadowTLS, BBR and
-rule-based routing are on. `8` shows the full status.)
+(The menu itself is in Chinese; it is translated here. The status block on top shows the
+server's IP; how many Snell services run, on which versions, their memory; whether ShadowTLS, BBR
+and rule-based routing are on, green when running or enabled. `8` shows the full status.)
 
 ## Changing the port, PSK or DNS
 

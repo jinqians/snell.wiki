@@ -1,9 +1,9 @@
-> 本页从 [README](https://github.com/jinqians/snell.sh#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
+> 本页从 [README](https://github.com/jinqians/snell#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
 
-仓库内提供一份可参考的 Surge 完整配置：[surge.conf](https://github.com/jinqians/snell.sh/blob/main/surge.conf)
+仓库内提供一份可参考的 Surge 完整配置：[surge.conf](https://github.com/jinqians/snell/blob/main/surge.conf)
 
 ```
-https://raw.githubusercontent.com/jinqians/snell.sh/refs/heads/main/surge.conf
+https://raw.githubusercontent.com/jinqians/snell/refs/heads/main/surge.conf
 ```
 
 包含的内容：

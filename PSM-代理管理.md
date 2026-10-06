@@ -1,4 +1,4 @@
-> 本页从 [README](https://github.com/jinqians/snell.sh#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
+> 本页从 [README](https://github.com/jinqians/snell#readme) 移来 ｜ [Wiki 首页](Home) ｜ [English](Overview)
 
 如果你的需求不止 Snell，推荐使用同作者的
 **[PSM — Proxy Stack Manager](https://github.com/jinqians/proxy-stack)**：

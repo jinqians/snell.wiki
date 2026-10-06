@@ -21,4 +21,4 @@
 - [Protocols](Protocols)
 - [Surge config](Surge-Config)
 
-[README](https://github.com/jinqians/snell.sh#readme)
+[README](https://github.com/jinqians/snell#readme)

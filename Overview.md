@@ -1,4 +1,4 @@
-> Moved here from the [README](https://github.com/jinqians/snell.sh#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
+> Moved here from the [README](https://github.com/jinqians/snell#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
 
 This project offers **two ways** to deploy a Snell server; pick whichever fits:
 
@@ -59,7 +59,7 @@ sources/                # backup of the official Snell v4 packages
 ```
 
 > ⚠️ Keep `snell.sh`, `snell-centos.sh` and `snell-alpine.sh` in the root: older installs' `snell` command and
-> PSM fetch `https://raw.githubusercontent.com/jinqians/snell.sh/main/<script>.sh` directly, and raw URLs can't
+> PSM fetch `https://raw.githubusercontent.com/jinqians/snell/main/<script>.sh` directly, and raw URLs can't
 > be redirected. New versions rewrite an old `snell` command to use the short domain. The other scripts are only
 > reached through the short domains or from the main script, so moving them only needs the Cloudflare redirects changed.
 > The source lives in `src/`; what's published are the single files `bash tools/build.sh` generates (`bash <(curl …)` can only fetch one file).

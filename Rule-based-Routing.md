@@ -1,4 +1,4 @@
-> Moved here from the [README](https://github.com/jinqians/snell.sh#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
+> Moved here from the [README](https://github.com/jinqians/snell#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
 
 The server stays the **official snell-server** — not sing-box or open-snell or any other
 reimplementation. Routing applies to **the connections it makes**: the sites clients reach through

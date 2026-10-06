@@ -1,9 +1,9 @@
-> Moved here from the [README](https://github.com/jinqians/snell.sh#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
+> Moved here from the [README](https://github.com/jinqians/snell#readme) ｜ [Wiki home](Home) ｜ [中文](项目介绍)
 
-A complete Surge configuration is included for reference: [surge.conf](https://github.com/jinqians/snell.sh/blob/main/surge.conf)
+A complete Surge configuration is included for reference: [surge.conf](https://github.com/jinqians/snell/blob/main/surge.conf)
 
 ```
-https://raw.githubusercontent.com/jinqians/snell.sh/refs/heads/main/surge.conf
+https://raw.githubusercontent.com/jinqians/snell/refs/heads/main/surge.conf
 ```
 
 What's inside:
