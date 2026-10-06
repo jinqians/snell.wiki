@@ -3,7 +3,7 @@
 The server stays the **official snell-server** — not sing-box or open-snell or any other
 reimplementation. Routing applies to **the connections it makes**: the sites clients reach through
 Snell go direct, are rejected, or leave through another exit (a residential SOCKS5, WARP …).
-Main menu `12. Rule-based routing`:
+Main menu `11. Rule-based routing`:
 
 1. (optional) `4. Add an exit`: SOCKS5, HTTP proxy, Shadowsocks, or WireGuard (for WARP, the values wgcf and similar tools generate).
 2. `2. Add a rule`: what to match, then where it goes (reject / direct / an exit). Presets: ads and
